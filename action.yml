@@ -1,5 +1,7 @@
 name: Confluent schema registry Github Action
-description: This action will upload a schema to the Confluent schema registry and return the schema ID.
+description:
+  This action will upload a schema to the Confluent schema registry and return
+  the schema ID.
 
 inputs:
   milliseconds:
