@@ -20,6 +20,8 @@ export default {
   //   }
   // },
   extensionsToTreatAsEsm: ['.ts'],
+  globalSetup: './__tests__/global-setup.ts',
+  globalTeardown: './__tests__/global-teardown.ts',
   moduleFileExtensions: ['ts', 'js'],
   preset: 'ts-jest',
   reporters: ['default'],
@@ -27,6 +29,7 @@ export default {
   testEnvironment: 'node',
   testMatch: ['**/*.test.ts'],
   testPathIgnorePatterns: ['/dist/', '/node_modules/'],
+  testTimeout: 60000,
   transform: {
     '^.+\\.ts$': [
       'ts-jest',

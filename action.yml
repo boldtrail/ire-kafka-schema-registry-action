@@ -1,17 +1,36 @@
-name: Confluent schema registry Github Action
+name: Confluent Schema Registry Action
 description:
-  This action will upload a schema to the Confluent schema registry and return
-  the schema ID.
+  Validate, check compliance, and apply AVRO schema changes to Confluent Schema
+  Registry
 
 inputs:
-  milliseconds:
-    description: Your input description here
+  action:
+    description: 'Action to perform: validate, check, or apply'
     required: true
-    default: '1000'
+  schema-file-path:
+    description: 'Path to the AVRO schema file (e.g., kafka/schemas/Deal.avsc)'
+    required: true
+  subject:
+    description:
+      'Schema Registry subject name (required for check and apply actions)'
+    required: false
+  schema-registry-url:
+    description: 'Schema Registry URL'
+    required: false
+  schema-registry-user:
+    description: 'Schema Registry username for authentication'
+    required: false
+  schema-registry-password:
+    description: 'Schema Registry password for authentication'
+    required: false
 
 outputs:
-  time:
-    description: Your output description here
+  validation-result:
+    description: 'Result of the validation/check/apply operation'
+  schema-id:
+    description: 'Schema ID (returned for apply action)'
+  schema-version:
+    description: 'Schema version (returned for check and apply actions)'
 
 runs:
   using: node24
