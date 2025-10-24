@@ -53,12 +53,13 @@ jobs:
         id: checkout
         uses: actions/checkout@v5
 
-      - name: Test Local Action
+      - name: Test Local Action - Validate Schema
         id: test-action
         uses: ./
         with:
-          milliseconds: 2000
+          action: validate
+          schema-file-path: __tests__/fixtures/valid-schema.avsc
 
       - name: Print Output
         id: output
-        run: echo "${{ steps.test-action.outputs.time }}"
+        run: echo "${{ steps.test-action.outputs.validation-result }}"
