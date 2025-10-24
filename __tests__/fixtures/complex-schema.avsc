@@ -1,0 +1,45 @@
+{
+  "type": "record",
+  "name": "ComplexRecord",
+  "namespace": "com.example.test",
+  "doc": "A complex schema for testing",
+  "fields": [
+    {
+      "name": "id",
+      "type": "string",
+      "doc": "Unique identifier"
+    },
+    {
+      "name": "timestamp",
+      "type": "long",
+      "logicalType": "timestamp-millis"
+    },
+    {
+      "name": "status",
+      "type": {
+        "type": "enum",
+        "name": "Status",
+        "symbols": ["ACTIVE", "INACTIVE", "PENDING"]
+      }
+    },
+    {
+      "name": "tags",
+      "type": {
+        "type": "array",
+        "items": "string"
+      }
+    },
+    {
+      "name": "metadata",
+      "type": {
+        "type": "map",
+        "values": "string"
+      }
+    },
+    {
+      "name": "optional_field",
+      "type": ["null", "string"],
+      "default": null
+    }
+  ]
+}
