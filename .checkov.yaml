@@ -6,4 +6,3 @@ skip-path:
   - node_modules/
   - dist/
   - coverage/
-

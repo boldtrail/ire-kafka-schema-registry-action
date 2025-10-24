@@ -7,11 +7,11 @@ scan:
     - node_modules
     - dist
     - coverage
-  
+
   # Skip large files that cause memory issues
   skip-files:
-    - "**/*.map"
-    - "dist/index.js"
+    - '**/*.map'
+    - 'dist/index.js'
 
 # Scanners to use
 scanners:
