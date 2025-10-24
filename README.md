@@ -227,12 +227,12 @@ It's recommended to store Schema Registry credentials as GitHub Secrets:
 
 1. Go to your repository Settings → Secrets and variables → Actions
 2. Add the following secrets:
-  - `STAGING_SCHEMA_REGISTRY_URL`
-  - `STAGING_SCHEMA_REGISTRY_USER`
-  - `STAGING_SCHEMA_REGISTRY_PASSWORD`
-  - `PROD_SCHEMA_REGISTRY_URL`
-  - `PROD_SCHEMA_REGISTRY_USER`
-  - `PROD_SCHEMA_REGISTRY_PASSWORD`
+   - `STAGING_SCHEMA_REGISTRY_URL`
+   - `STAGING_SCHEMA_REGISTRY_USER`
+   - `STAGING_SCHEMA_REGISTRY_PASSWORD`
+   - `PROD_SCHEMA_REGISTRY_URL`
+   - `PROD_SCHEMA_REGISTRY_USER`
+   - `PROD_SCHEMA_REGISTRY_PASSWORD`
 
 This allows you to configure different Schema Registry environments (staging,
 production) for different workflow steps.
