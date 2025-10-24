@@ -1,9 +1,9 @@
 # Checkov static analysis configuration
 # https://www.checkov.io/2.Basics/CLI%20Command%20Reference.html
 
-# Skip scanning these directories
+# Skip scanning these directories (third-party and generated code)
 skip-path:
-  - node_modules
-  - dist
-  - coverage
+  - node_modules/
+  - dist/
+  - coverage/
 
