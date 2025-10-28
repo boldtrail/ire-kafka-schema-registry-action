@@ -1,0 +1,14 @@
+services:
+  apicurio-registry:
+    image: apicurio/apicurio-registry-mem:latest-snapshot
+    container_name: apicurio-registry-test
+    ports:
+      - '8080:8080'
+    environment:
+      # keep memory footprint small for fast startup
+      - JAVA_OPTS=-Xmx128m
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:8080/apis/ccompat/v7']
+      interval: 1s
+      timeout: 1s
+      retries: 6

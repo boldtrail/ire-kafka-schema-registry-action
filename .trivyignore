@@ -1,0 +1,7 @@
+# Trivy ignore file
+# Ignore vulnerabilities in third-party dependencies that we don't control
+
+# Skip scanning node_modules - third-party code
+# Skip scanning dist - compiled output
+# Skip scanning coverage - test reports
+

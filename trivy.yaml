@@ -1,0 +1,25 @@
+# Trivy configuration file
+# https://aquasecurity.github.io/trivy/latest/docs/configuration/
+
+scan:
+  # Skip scanning these paths
+  skip-dirs:
+    - node_modules
+    - dist
+    - coverage
+
+  # Skip large files that cause memory issues
+  skip-files:
+    - '**/*.map'
+    - 'dist/index.js'
+
+# Scanners to use
+scanners:
+  - vuln
+  - misconfig
+  - secret
+
+# Vulnerability scanning options
+vulnerability:
+  # Only report vulnerabilities with available fixes
+  ignore-unfixed: false

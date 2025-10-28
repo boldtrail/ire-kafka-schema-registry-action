@@ -1,0 +1,37 @@
+name: Confluent Schema Registry Action
+description:
+  Validate, check compliance, and apply AVRO schema changes to Confluent Schema
+  Registry
+
+inputs:
+  action:
+    description: 'Action to perform: validate, check, or apply'
+    required: true
+  schema-file-path:
+    description: 'Path to the AVRO schema file (e.g., kafka/schemas/Deal.avsc)'
+    required: true
+  subject:
+    description:
+      'Schema Registry subject name (required for check and apply actions)'
+    required: false
+  schema-registry-url:
+    description: 'Schema Registry URL'
+    required: false
+  schema-registry-user:
+    description: 'Schema Registry username for authentication'
+    required: false
+  schema-registry-password:
+    description: 'Schema Registry password for authentication'
+    required: false
+
+outputs:
+  validation-result:
+    description: 'Result of the validation/check/apply operation'
+  schema-id:
+    description: 'Schema ID (returned for apply action)'
+  schema-version:
+    description: 'Schema version (returned for check and apply actions)'
+
+runs:
+  using: node24
+  main: dist/index.js
