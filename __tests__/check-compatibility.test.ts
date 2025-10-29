@@ -7,8 +7,8 @@ jest.unstable_mockModule('@actions/core', () => core)
 const { run } = await import('../src/main.js')
 
 describe('Check Compatibility Action', () => {
-  const schemaRegistryUrl = global.__SCHEMA_REGISTRY_URL__
-  const testSubject = global.__TEST_SUBJECT__
+  const schemaRegistryUrl = 'http://localhost:8080/apis/ccompat/v7'
+  const testSubject = 'test-user-subject'
 
   afterEach(() => {
     jest.resetAllMocks()

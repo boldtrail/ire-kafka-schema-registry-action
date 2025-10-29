@@ -9,7 +9,7 @@ jest.unstable_mockModule('@actions/core', () => core)
 const { run } = await import('../src/main.js')
 
 describe('Apply Schema Action', () => {
-  const schemaRegistryUrl = global.__SCHEMA_REGISTRY_URL__
+  const schemaRegistryUrl = 'http://localhost:8080/apis/ccompat/v7'
   const testSubject = 'apply-test-subject'
 
   afterEach(() => {
