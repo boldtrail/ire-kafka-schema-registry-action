@@ -41,7 +41,7 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^1.11.1",
-    "@confluentinc/schemaregistry": "^1.6.0",
+    "@confluentinc/schemaregistry": "^1.7.0",
     "avsc": "^5.7.9"
   },
   "devDependencies": {
