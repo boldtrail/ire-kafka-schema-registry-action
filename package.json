@@ -40,7 +40,7 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^1.11.1",
+    "@actions/core": "^2.0.1",
     "@confluentinc/schemaregistry": "^1.6.0",
     "avsc": "^5.7.9"
   },
